@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "team": "Jamoa",
+    "project": "Loyiha"
+  },
+  "header": {
+    "logoAlt": "Glooma Logo",
+    "menu": "Menyu",
+    "openNav": "Navigatsiyani ochish",
+    "title": "Biz Glooma jamoasimiz",
+    "subtitle": "Odamlar hayotini yaxshilash uchun tibbiy AI yechimlar yaratamiz",
+    "learnMore": "Ko'proq biling",
+    "tagline": "Kelajakning tibbiy texnologiyalari — bugun",
+    "aiMonitoring": "AI monitoring",
+    "realtime": "real vaqtda",
+    "pulse": "Puls",
+    "tests": "Tahlillar",
+    "ready": "tayyor",
+    "aiComment": "AI sharhi",
+    "aiCommentText": "Natijalar normada. 6 oydan keyin qayta tahlil tavsiya etiladi."
+  },
+  "about": {
+    "sectionLabel": "jamoa haqida",
+    "title": "Glooma — yangi avlod tibbiy texnologiyalar",
+    "description1": "Glooma — tibbiy sohada mahsulotlar yaratayotgan yosh dasturchilar jamoasi.",
+    "description2": "Bizning asosiy maqsadimiz — tibbiyotni qulayroq, qulayroq va texnologik jihatdan rivojlantirish.",
+    "description3": "Hozirda biz jismoniy hujjatlarni almashtirish va tibbiy jarayonlardan keraksiz rutinani olib tashlash uchun tibbiy kartalarni to'liq raqamlashtirish tizimi ustida ishlayapmiz.",
+    "valuesTitle": "Glooma qadriyatlari",
+    "value1Title": "Bemorga g'amxo'rlik",
+    "value1Desc": "Biz odamlar va shifokorlarning haqiqiy ehtiyojlari atrofida yechimlar yaratamiz.",
+    "value2Title": "Texnologiklik",
+    "value2Desc": "Ma'lumotlarni tahlil qilish va jarayonlarni avtomatlashtirish uchun zamonaviy AI yondashuvlaridan foydalanamiz.",
+    "value3Title": "Raqamli ekotizim",
+    "value3Desc": "Biz klinikalar, laboratoriyalar va bemorlarni bitta xavfsiz makonda birlashtiramiz."
+  },
+  "project": {
+    "sectionLabel": "loyiha",
+    "title": "AI Med",
+    "goal": "Loyihaning maqsadi — bitta ilovani yaratish, unda:",
+    "goal1": "Tibbiy kartalar to'liq raqamli",
+    "goal2": "Klinikaga qog'oz hujjatlar yuritish shart emas",
+    "goal3": "AI foydalanuvchining tibbiy tahlillarini avtomatik oladi",
+    "goal4": "AI natijalarni oddiy va tushunarli tilda tushuntiradi",
+    "goal5": "Hammasi bemorning shaxsiy kabinetida saqlanadi",
+    "goal6": "Klinikalar va laboratoriyalarni ulash mumkin",
+    "patientCabinet": "Bemorning shaxsiy kabineti",
+    "demoInterface": "demo interfeys",
+    "digitalCard": "Raqamli karta",
+    "updatedToday": "bugun yangilandi",
+    "lastTest": "Oxirgi tahlil",
+    "bloodBiochemistry": "qon biokimyosi",
+    "aiProcessed": "AI natijalarni qayta ishladi va tushunarli shaklda tushuntirish tayyorladi.",
+    "connectedClinics": "Ulangan klinikalar",
+    "institutions": "muassasalar",
+    "demoNote": "Misol uchun vizualizatsiya. Haqiqiy interfeys klinikalar va bemorlarning talablariga moslashtiriladi."
+  },
+  "team": {
+    "sectionLabel": "jamoa",
+    "title": "Gloomani yaratayotgan odamlar",
+    "description": "Biz tibbiy ekspertiza va zamonaviy texnologiyalarni birlashtirib, sun'iy intellekt asosida xavfsiz va tushunarli yechimlar yaratamiz.",
+    "roles": {
+      "frontendEngineer": "Frontend Engineer",
+      "backendEngineer": "Backend Engineer",
+      "dataScientist": "Data Scientist & ML Researcher"
+    },
+    "members": {
+      "maksim": {
+        "bio": "3+ yillik ML tajribasi · M.Sc. (MEPhI)"
+      },
+      "feruz": {
+        "bio": "Frontend Architecture · Masshtablanadigan interfeyslar · Foydalanuvchi tajribasi"
+      },
+      "obid": {
+        "bio": "Backend Logic · Mikroservislar · Integratsiya"
+      },
+      "azamat": {
+        "bio": "Veb interfeyslar · Ishlash · Qulaylik"
+      }
+    }
+  },
+  "footer": {
+    "logoAlt": "Glooma Logo",
+    "copyright": "© 2025"
+  },
+  "reklama": {
+    "title": "Loyiha haqida ko'proq bilmoqchimisiz?",
+    "subtitle": "AI Med rasmiy veb-saytiga o'ting.",
+    "button": "🌐 Glooma.com ni ochish"
+  }
+}
+

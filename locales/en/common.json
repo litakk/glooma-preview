@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "team": "Team",
+    "project": "Project"
+  },
+  "header": {
+    "logoAlt": "Glooma Logo",
+    "menu": "Menu",
+    "openNav": "Open navigation",
+    "title": "We are the Glooma team",
+    "subtitle": "Creating medical AI solutions to improve people's lives",
+    "learnMore": "Learn more",
+    "tagline": "Medical technologies of the future — today",
+    "aiMonitoring": "AI monitoring",
+    "realtime": "real-time",
+    "pulse": "Pulse",
+    "tests": "Tests",
+    "ready": "ready",
+    "aiComment": "AI Comment",
+    "aiCommentText": "Results are normal. We recommend a repeat test in 6 months."
+  },
+  "about": {
+    "sectionLabel": "about team",
+    "title": "Glooma — next-generation medical technologies",
+    "description1": "Glooma is a team of young developers creating products in the medical field.",
+    "description2": "Our main focus is to make medicine more accessible, convenient, and technologically advanced.",
+    "description3": "We are currently working on a system for complete digitization of medical records to replace physical documents and remove unnecessary routine from medical processes.",
+    "valuesTitle": "Glooma Values",
+    "value1Title": "Patient Care",
+    "value1Desc": "We build solutions around the real needs of people and doctors.",
+    "value2Title": "Technology",
+    "value2Desc": "We use modern AI approaches for data analysis and process automation.",
+    "value3Title": "Digital Ecosystem",
+    "value3Desc": "We unite clinics, laboratories, and patients in a single secure space."
+  },
+  "project": {
+    "sectionLabel": "project",
+    "title": "AI Med",
+    "goal": "The project's goal is to create a unified application where:",
+    "goal1": "Medical records are completely digital",
+    "goal2": "Clinics don't need to maintain paper documents",
+    "goal3": "AI automatically receives user's medical test results",
+    "goal4": "AI explains results in simple and understandable language",
+    "goal5": "Everything is stored in the patient's personal account",
+    "goal6": "Clinics and laboratories can be connected",
+    "patientCabinet": "Patient Personal Account",
+    "demoInterface": "demo interface",
+    "digitalCard": "Digital Card",
+    "updatedToday": "updated today",
+    "lastTest": "Last Test",
+    "bloodBiochemistry": "blood biochemistry",
+    "aiProcessed": "AI processed the results and prepared an explanation in an understandable form.",
+    "connectedClinics": "Connected Clinics",
+    "institutions": "institutions",
+    "demoNote": "Visualization for example. The real interface will be adapted to the requirements of clinics and patients."
+  },
+  "team": {
+    "sectionLabel": "team",
+    "title": "People who create Glooma",
+    "description": "We combine medical expertise and modern technologies to create safe and understandable solutions based on artificial intelligence.",
+    "roles": {
+      "frontendEngineer": "Frontend Engineer",
+      "backendEngineer": "Backend Engineer",
+      "dataScientist": "Data Scientist & ML Researcher"
+    },
+    "members": {
+      "maksim": {
+        "bio": "3+ years' ML experience · M.Sc. (MEPhI)"
+      },
+      "feruz": {
+        "bio": "Frontend Architecture · Scalable Interfaces · User Experience"
+      },
+      "obid": {
+        "bio": "Backend Logic · Microservices · Integration"
+      },
+      "azamat": {
+        "bio": "Web Interfaces · Performance · Accessibility"
+      }
+    }
+  },
+  "footer": {
+    "logoAlt": "Glooma Logo",
+    "copyright": "© 2025"
+  },
+  "reklama": {
+    "title": "Want to learn more about the project?",
+    "subtitle": "Visit the official AI Med website.",
+    "button": "🌐 Open glooma.com"
+  }
+}
+

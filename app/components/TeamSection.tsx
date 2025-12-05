@@ -1,3 +1,7 @@
+'use client';
+
+import { useTranslation } from 'react-i18next';
+
 type TeamRole =
   | "Frontend Engineer"
   | "Backend Engineer"
@@ -7,7 +11,7 @@ interface TeamMember {
   id: number;
   name: string;
   role: TeamRole;
-  bio: string;
+  bioKey: string;
   photo: string;
 }
 
@@ -16,33 +20,35 @@ const teamMembers: TeamMember[] = [
     id: 1,
     name: "Maksim Nikolin",
     role: "Data Scientist & ML Researcher",
-    bio: "3+ years' ML experience · M.Sc. (MEPhI)",
+    bioKey: "maksim",
     photo: "/maksim.jpg"
   },
   {
     id: 2,
     name: "Feruz Aliev",
     role: "Frontend Engineer",
-    bio: "Frontend Architecture · Scalable Interfaces · User Experience",
+    bioKey: "feruz",
     photo: "/feruz.jpg"
   },
   {
     id: 3,
     name: "Obidjon Shokirov",
     role: "Backend Engineer",
-    bio: "Backend Logic · Microservices · Integration",
+    bioKey: "obid",
     photo: "/obid.jpg"
   },
   {
     id: 4,
     name: "Azamat Uzakov",
     role: "Frontend Engineer",
-    bio: "Web Interfaces · Performance · Accessibility",
+    bioKey: "azamat",
     photo: "/azamat.jpg"
   },
 ];
 
 export function TeamSection() {
+  const { t } = useTranslation('common');
+
   return (
     <section
       id="team"
@@ -51,16 +57,14 @@ export function TeamSection() {
       <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-glooma-bright">
-            команда
+            {t('team.sectionLabel')}
           </p>
           <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-glooma-dark sm:text-3xl lg:text-4xl">
-            Люди, которые создают Glooma
+            {t('team.title')}
           </h2>
         </div>
         <p className="max-w-md text-xs text-glooma-dark/70 sm:text-sm">
-          Мы объединяем медицинскую экспертизу и современные технологии, чтобы
-          создавать безопасные и понятные решения на основе искусственного
-          интеллекта.
+          {t('team.description')}
         </p>
       </div>
 
@@ -86,7 +90,7 @@ export function TeamSection() {
                 {member.role}
               </p>
               <p className="mt-3 text-xs leading-relaxed text-glooma-dark/75">
-                {member.bio}
+                {t(`team.members.${member.bioKey}.bio`)}
               </p>
             </div>
           </article>

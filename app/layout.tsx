@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { I18nProvider } from "./components/I18nProvider";
+import { LanguageInitializer } from "./components/LanguageInitializer";
 
 export const metadata: Metadata = {
   title: "Glooma — медицинские AI-решения",
@@ -20,7 +22,10 @@ export default function RootLayout({
   return (
     <html lang="ru">
       <body className="min-h-screen bg-glooma-bg text-glooma-dark">
-        {children}
+        <I18nProvider>
+          <LanguageInitializer />
+          {children}
+        </I18nProvider>
       </body>
     </html>
   );

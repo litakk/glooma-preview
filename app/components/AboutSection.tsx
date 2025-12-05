@@ -1,4 +1,10 @@
+'use client';
+
+import { useTranslation } from 'react-i18next';
+
 export function AboutSection() {
+  const { t } = useTranslation('common');
+
   return (
     <section
       id="about"
@@ -7,31 +13,27 @@ export function AboutSection() {
       <div className="grid gap-10 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] md:items-start">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-glooma-bright">
-            о команде
+            {t('about.sectionLabel')}
           </p>
           <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-glooma-dark sm:text-3xl lg:text-4xl">
-            Glooma — медицинские технологии нового поколения
+            {t('about.title')}
           </h2>
           <div className="mt-6 space-y-4 text-sm leading-relaxed text-glooma-dark/85 sm:text-base">
             <p>
-              Glooma — это команда молодых разработчиков, создающих продукты в
-              медицинской сфере.
+              {t('about.description1')}
             </p>
             <p>
-              Наш основной фокус — сделать медицину доступнее, удобнее и
-              технологичнее.
+              {t('about.description2')}
             </p>
             <p>
-              Сейчас мы работаем над системой полной цифровизации медицинских
-              карт, чтобы заменить физические документы и убрать лишнюю рутину
-              из медицинских процессов.
+              {t('about.description3')}
             </p>
           </div>
         </div>
 
         <div className="space-y-4 rounded-3xl border border-glooma-bright/20 bg-white p-5 shadow-md shadow-glooma-bright/10">
           <h3 className="text-sm font-semibold text-glooma-dark">
-            Ценности Glooma
+            {t('about.valuesTitle')}
           </h3>
           <div className="space-y-3">
             <div className="flex gap-3">
@@ -52,10 +54,10 @@ export function AboutSection() {
               </div>
               <div>
                 <p className="text-xs font-semibold text-glooma-dark">
-                  Забота о пациенте
+                  {t('about.value1Title')}
                 </p>
                 <p className="mt-1 text-xs text-glooma-dark/70">
-                  Строим решения вокруг реальных потребностей людей и врачей.
+                  {t('about.value1Desc')}
                 </p>
               </div>
             </div>
@@ -66,11 +68,10 @@ export function AboutSection() {
               </div>
               <div>
                 <p className="text-xs font-semibold text-glooma-dark">
-                  Технологичность
+                  {t('about.value2Title')}
                 </p>
                 <p className="mt-1 text-xs text-glooma-dark/70">
-                  Используем современные AI-подходы для анализа данных и
-                  автоматизации процессов.
+                  {t('about.value2Desc')}
                 </p>
               </div>
             </div>
@@ -95,11 +96,10 @@ export function AboutSection() {
               </div>
               <div>
                 <p className="text-xs font-semibold text-glooma-dark">
-                  Цифровая экосистема
+                  {t('about.value3Title')}
                 </p>
                 <p className="mt-1 text-xs text-glooma-dark/70">
-                  Объединяем клиники, лаборатории и пациентов в едином
-                  безопасном пространстве.
+                  {t('about.value3Desc')}
                 </p>
               </div>
             </div>
